@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>O X Game — Tic Tac Toe</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>⭕ ❌ O X Game — Tic Tac Toe</h1>
+      <div class="controls">
+        <label class="select">
+          Mode:
+          <select id="mode">
+            <option value="pvp">2 Players</option>
+            <option value="bot-easy">Bot (Easy)</option>
+            <option value="bot-smart" selected>Bot (Smart)</option>
+          </select>
+        </label>
+        <label class="select">
+          You play:
+          <select id="youPlay">
+            <option value="X" selected>X</option>
+            <option value="O">O</option>
+          </select>
+        </label>
+        <button id="newGame">🆕 New Game</button>
+        <button id="resetScore">🔄 Reset Score</button>
+        <button id="themeToggle" aria-label="Toggle Theme">🌓</button>
+      </div>
+    </header>
+
+    <section class="status">
+      <div class="scores">
+        <div class="score">
+          <span>❌ X</span>
+          <strong id="scoreX">0</strong>
+        </div>
+        <div class="score">
+          <span>⭕ O</span>
+          <strong id="scoreO">0</strong>
+        </div>
+        <div class="score">
+          <span>🤝 Draws</span>
+          <strong id="scoreD">0</strong>
+        </div>
+      </div>
+      <p id="message" class="message">Your turn: <b>X</b></p>
+    </section>
+
+    <section class="board" id="board" aria-label="Tic Tac Toe Board" role="grid">
+      <button class="cell" data-i="0" role="gridcell" aria-label="Cell 1"></button>
+      <button class="cell" data-i="1" role="gridcell" aria-label="Cell 2"></button>
+      <button class="cell" data-i="2" role="gridcell" aria-label="Cell 3"></button>
+      <button class="cell" data-i="3" role="gridcell" aria-label="Cell 4"></button>
+      <button class="cell" data-i="4" role="gridcell" aria-label="Cell 5"></button>
+      <button class="cell" data-i="5" role="gridcell" aria-label="Cell 6"></button>
+      <button class="cell" data-i="6" role="gridcell" aria-label="Cell 7"></button>
+      <button class="cell" data-i="7" role="gridcell" aria-label="Cell 8"></button>
+      <button class="cell" data-i="8" role="gridcell" aria-label="Cell 9"></button>
+    </section>
+
+    <footer class="tips">
+      <small>Shortcuts: 1–9 to play | N = New Game | T = Toggle Theme</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
